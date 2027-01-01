@@ -1,0 +1,18 @@
+{
+  "label": "AI_ANALYSIS",
+  "epistemic_status": "hypothesis",
+  "summary_zh": {"text_zh": "输入记录包含货币政策说法，以下仅为条件性解释。", "source_ids": ["SOURCE_ID"]},
+  "confirmed_facts": [{"quote": "SOURCE_TITLE", "source_ids": ["SOURCE_ID"]}],
+  "unknown_information": ["尚不清楚实际政策细节及市场预期。"],
+  "conflicting_claims": [],
+  "assets": {
+    "us_stocks": {"transmission_mechanism_zh": "若融资条件发生变化，可能通过折现渠道形成压力，证据不足以确定方向。", "direction": "unknown", "time_horizon": "0-24h", "confidence": "low", "source_ids": ["SOURCE_ID"]},
+    "gold": {"transmission_mechanism_zh": "实际利率和避险需求可能形成相反影响，当前无法确定净压力。", "direction": "mixed", "time_horizon": "1-7d", "confidence": "low", "source_ids": ["SOURCE_ID"]},
+    "crude_oil": {"transmission_mechanism_zh": "输入不足以判断能源供需变化。", "direction": "unknown", "time_horizon": "1-7d", "confidence": "low", "source_ids": []},
+    "crypto": {"transmission_mechanism_zh": "若流动性预期改变，风险偏好可能成为传导渠道，但方向未知。", "direction": "unknown", "time_horizon": "0-24h", "confidence": "low", "source_ids": ["SOURCE_ID"]},
+    "us_treasuries": {"transmission_mechanism_zh": "政策预期可能通过收益率要求传导至债券，缺少期限及预期数据。", "direction": "unknown", "time_horizon": "1-7d", "confidence": "low", "source_ids": ["SOURCE_ID"]},
+    "usd": {"transmission_mechanism_zh": "相对利率预期可能影响美元需求，输入未提供其他经济体的对比。", "direction": "unknown", "time_horizon": "8-30d", "confidence": "low", "source_ids": ["SOURCE_ID"]}
+  },
+  "strongest_counter_evidence": {"text_zh": "输入未提供直接反对证据；政策变化可能已被预期。", "source_ids": []},
+  "evidence_that_would_change_assessment": [{"text_zh": "若新增官方细节与当前假设不一致，应重新评估传导机制。", "source_ids": ["SOURCE_ID"]}]
+}

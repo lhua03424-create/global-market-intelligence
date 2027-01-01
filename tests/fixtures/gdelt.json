@@ -1,0 +1,6 @@
+[
+ {"id":"20201108120000-1","url":"https://example.org/news/1?utm_source=test","title":"TEST ONLY central bank confirms emergency interest rate meeting","language":"eng"},
+ {"id":"20201108120000-T2","url":"https://example.net/news/2","title":"TEST ONLY central bank denies emergency interest rate meeting","language":"eng"},
+ {"id":"20201108120000-3","url":"https://reuters.com/news/3","title":"TEST ONLY excluded"},
+ {"id":"20201108120000-4","url":"https://example.org/news/4","title":null}
+]

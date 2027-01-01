@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- SYNTHETIC TEST DATA ONLY: not real news or publication dates. -->
+<rss version="2.0"><channel><title>TEST FIXTURE ONLY</title>
+<item><title>TEST ONLY A</title><link>https://www.federalreserve.gov/test-only/a.htm</link><guid>test-a</guid><pubDate>Mon, 02 Nov 2020 14:00:00 -0500</pubDate></item>
+<item><title>TEST ONLY B</title><link>https://www.federalreserve.gov/test-only/b.htm</link><pubDate>Tue, 03 Nov 2020 14:00:00 GMT</pubDate></item>
+<item><title>TEST ONLY DUPLICATE</title><link>https://www.federalreserve.gov/test-only/a.htm</link><guid>different-guid</guid><pubDate>Mon, 02 Nov 2020 14:00:00 -0500</pubDate></item>
+<item><title>TEST ONLY UNKNOWN DATE</title><link>https://www.federalreserve.gov/test-only/c.htm</link></item>
+<item><title>TEST ONLY BAD DATE</title><link>https://www.federalreserve.gov/test-only/d.htm</link><pubDate>not-a-date</pubDate></item>
+<item><title>TEST ONLY INVALID LINK</title><link>https://example.invalid/a</link></item>
+</channel></rss>

@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Synthetic test only. -->
+<rss><channel><title>TEST ONLY</title><item><title>TEST ONLY announcement</title><link>https://www.bea.gov/test/one</link><guid>test-one</guid><pubDate>Fri, 06 Nov 2020 09:00:00 +0900</pubDate><description>TEST ONLY original metadata</description></item><item><title>TEST ONLY unknown time</title><link>https://www.bea.gov/test/two</link><pubDate>2020-11-06</pubDate></item></channel></rss>

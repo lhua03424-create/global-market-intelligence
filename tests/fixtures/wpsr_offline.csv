@@ -1,0 +1,14 @@
+Offline Sample,TEST ONLY - not real EIA data
+Report,Weekly Petroleum Status Report
+Week Ending,2020-07-03
+Release Date,2020-07-09
+Release Time,10:30 AM EDT
+Table,Row,Unit,Current,Previous,Change
+Stocks,Crude Oil (Excluding SPR),million barrels,400.0,401.0,-1.0
+Stocks,Strategic Petroleum Reserve,million barrels,600,599,1
+Stocks,Total Motor Gasoline,million barrels,200,201,-1
+Stocks,Distillate Fuel Oil,million barrels,150,148,2
+Supply,U.S. Crude Oil Production,thousand barrels per day,12000,12000,0
+Refinery,Refinery Utilization,percent,90,89,1
+Supply,Crude Oil Imports,thousand barrels per day,6000,6001,-1
+Supply,Total Products Supplied,thousand barrels per day,20000,20001,-1

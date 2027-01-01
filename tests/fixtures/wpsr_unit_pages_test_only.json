@@ -1,0 +1,5 @@
+{
+  "notice": "TEST ONLY synthetic unit headings and dates, NOT a verified EIA PDF template",
+  "table1": ["TEST ONLY\nTable 1. U.S. Petroleum Balance Sheet\nWeek Ending 2020-01-10\nPetroleum Stocks (Million Barrels)", "TEST ONLY\nPetroleum Supply (Thousand Barrels per Day)"],
+  "table9": ["TEST ONLY\nTable 9. U.S. and PAD District Weekly Estimates\nWeek Ending 2020-01-10\nRefinery Inputs (Thousand Barrels per Day)\nOperable Utilization (Percent)"]
+}

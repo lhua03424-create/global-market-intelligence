@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- SYNTHETIC TEST DATA ONLY. Atom parsing coverage, not a live feed snapshot. -->
+<feed xmlns="http://www.w3.org/2005/Atom"><title>TEST ONLY ATOM</title>
+<entry><title>TEST ONLY published</title><id>urn:test:bls:a</id><link rel="self" href="https://www.bls.gov/feed/test-only"/><link rel="alternate" href="https://www.bls.gov/test-only/a.htm"/><published>2020-11-06T08:30:00-05:00</published><updated>2020-11-07T13:00:00Z</updated></entry>
+<entry><title>TEST ONLY updated alone</title><id>urn:test:bls:b</id><link href="https://www.bls.gov/test-only/b.htm"/><updated>2020-11-07T13:00:00Z</updated></entry>
+</feed>

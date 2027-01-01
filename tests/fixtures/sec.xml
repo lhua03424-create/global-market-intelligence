@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- SYNTHETIC TEST DATA ONLY: no real companies, filings, dates, or accession numbers. -->
+<rss version="2.0" xmlns:edgar="http://www.sec.gov/Archives/edgar"><channel><title>TEST ONLY SEC</title>
+<item><title>Misleading title says 10-K; actual structured type is 8-K</title><link>https://www.sec.gov/Archives/edgar/data/1/test-only-index.htm</link><pubDate>Fri, 06 Nov 2020 13:30:00 GMT</pubDate><edgar:xbrlFiling><edgar:companyName>TEST ONLY COMPANY A</edgar:companyName><edgar:cikNumber>1</edgar:cikNumber><edgar:formType>8-K</edgar:formType><edgar:accessionNumber>0000000001-20-000001</edgar:accessionNumber><edgar:filingDate>11/06/2020</edgar:filingDate><edgar:acceptanceDatetime>20201106083000</edgar:acceptanceDatetime><edgar:xbrlFiles><edgar:xbrlFile edgar:url="https://www.sec.gov/Archives/edgar/TEST_ONLY_attachment.zip" /></edgar:xbrlFiles></edgar:xbrlFiling></item>
+<item><title>TEST ONLY duplicate with changed title/link</title><link>https://www.sec.gov/Archives/edgar/data/1/test-only-alternate.htm</link><edgar:xbrlFiling><edgar:formType>8-K</edgar:formType><edgar:accessionNumber>0000000001-20-000001</edgar:accessionNumber></edgar:xbrlFiling></item>
+<item><title>TEST ONLY 6-K</title><edgar:xbrlFiling><edgar:formType>6-K</edgar:formType><edgar:accessionNumber>0000000001-20-000002</edgar:accessionNumber><edgar:acceptanceDatetime>2020-11-06T08:30:00-05:00</edgar:acceptanceDatetime></edgar:xbrlFiling></item>
+<item><title>TEST ONLY 10-Q</title><edgar:xbrlFiling><edgar:formType>10-Q</edgar:formType><edgar:accessionNumber>0000000001-20-000003</edgar:accessionNumber><edgar:filingDate>2020-11-06</edgar:filingDate></edgar:xbrlFiling></item>
+<item><title>TEST ONLY 10-K</title><edgar:xbrlFiling><edgar:formType>10-K</edgar:formType><edgar:accessionNumber>0000000001-20-000004</edgar:accessionNumber></edgar:xbrlFiling></item>
+<item><title>TEST ONLY 20-F</title><edgar:xbrlFiling><edgar:formType>20-F</edgar:formType><edgar:accessionNumber>0000000001-20-000005</edgar:accessionNumber><edgar:filingDate>20201106</edgar:filingDate></edgar:xbrlFiling></item>
+<item><title>TEST ONLY excluded amendment</title><edgar:xbrlFiling><edgar:formType>10-K/A</edgar:formType><edgar:accessionNumber>0000000001-20-000006</edgar:accessionNumber></edgar:xbrlFiling></item>
+<item><title>TEST ONLY excluded Form 4</title><edgar:xbrlFiling><edgar:formType>4</edgar:formType><edgar:accessionNumber>0000000001-20-000007</edgar:accessionNumber></edgar:xbrlFiling></item>
+<item><title>TEST ONLY company 10-K (CIK 1) must not be inferred</title><edgar:xbrlFiling><edgar:accessionNumber>0000000001-20-000008</edgar:accessionNumber></edgar:xbrlFiling></item>
+<item><title>TEST ONLY missing accession</title><edgar:xbrlFiling><edgar:formType>8-K</edgar:formType></edgar:xbrlFiling></item>
+</channel></rss>

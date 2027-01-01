@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- SYNTHETIC TEST DATA ONLY. No real releases, numbers, or publication dates. -->
+<rss version="2.0"><channel><title>TEST ONLY BLS</title>
+<item><title>TEST ONLY employment month A</title><link>https://www.bls.gov/news.release/test-only.nr0.htm</link><guid>test-release-a</guid><pubDate>Fri, 02 Oct 2020 08:30:00 -0400</pubDate></item>
+<item><title>TEST ONLY employment month B</title><link>https://www.bls.gov/news.release/test-only.nr0.htm</link><guid>test-release-b</guid><pubDate>Fri, 06 Nov 2020 08:30:00 -0500</pubDate></item>
+<item><title>TEST ONLY employment month B duplicate</title><link>https://www.bls.gov/news.release/test-only.nr0.htm</link><guid>test-release-b</guid><pubDate>Fri, 06 Nov 2020 08:30:00 -0500</pubDate></item>
+<item><title>TEST ONLY no date</title><link>https://www.bls.gov/test-only/unknown.htm</link><guid>test-unknown</guid></item>
+</channel></rss>

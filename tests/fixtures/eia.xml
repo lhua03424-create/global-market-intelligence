@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- SYNTHETIC TEST DATA ONLY. No real articles or publication dates. -->
+<rss version="2.0"><channel><title>TEST ONLY EIA</title>
+<item><title>TEST ONLY energy &amp; supply</title><link>https://www.eia.gov/todayinenergy/detail.php?id=TEST_ONLY_A</link><guid>test-energy-a</guid><pubDate>Tue, 03 Nov 2020 09:00:00 -0500</pubDate></item>
+<item><title>TEST ONLY date without timezone</title><link>http://www.eia.gov/test-only/b.htm</link><pubDate>Tue, 03 Nov 2020 09:00:00</pubDate></item>
+<item><title>TEST ONLY date only</title><link>https://www.eia.gov/test-only/c.htm</link><pubDate>2020-11-03</pubDate></item>
+<item><title>TEST ONLY wrong source</title><link>https://www.bls.gov/test-only/x.htm</link></item>
+</channel></rss>

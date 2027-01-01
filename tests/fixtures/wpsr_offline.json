@@ -1,0 +1,75 @@
+{
+  "metadata": {
+    "Offline Sample": "TEST ONLY - not real EIA data",
+    "Report": "Weekly Petroleum Status Report",
+    "Week Ending": "2020-07-03",
+    "Release Date": "2020-07-09",
+    "Release Time": "10:30 AM EDT"
+  },
+  "rows": [
+    {
+      "Table": "Stocks",
+      "Row": "Crude Oil (Excluding SPR)",
+      "Unit": "million barrels",
+      "Current": "400.0",
+      "Previous": "401.0",
+      "Change": "-1.0"
+    },
+    {
+      "Table": "Stocks",
+      "Row": "Strategic Petroleum Reserve",
+      "Unit": "million barrels",
+      "Current": "600",
+      "Previous": "599",
+      "Change": "1"
+    },
+    {
+      "Table": "Stocks",
+      "Row": "Total Motor Gasoline",
+      "Unit": "million barrels",
+      "Current": "200",
+      "Previous": "201",
+      "Change": "-1"
+    },
+    {
+      "Table": "Stocks",
+      "Row": "Distillate Fuel Oil",
+      "Unit": "million barrels",
+      "Current": "150",
+      "Previous": "148",
+      "Change": "2"
+    },
+    {
+      "Table": "Supply",
+      "Row": "U.S. Crude Oil Production",
+      "Unit": "thousand barrels per day",
+      "Current": "12000",
+      "Previous": "12000",
+      "Change": "0"
+    },
+    {
+      "Table": "Refinery",
+      "Row": "Refinery Utilization",
+      "Unit": "percent",
+      "Current": "90",
+      "Previous": "89",
+      "Change": "1"
+    },
+    {
+      "Table": "Supply",
+      "Row": "Crude Oil Imports",
+      "Unit": "thousand barrels per day",
+      "Current": "6000",
+      "Previous": "6001",
+      "Change": "-1"
+    },
+    {
+      "Table": "Supply",
+      "Row": "Total Products Supplied",
+      "Unit": "thousand barrels per day",
+      "Current": "20000",
+      "Previous": "20001",
+      "Change": "-1"
+    }
+  ]
+}

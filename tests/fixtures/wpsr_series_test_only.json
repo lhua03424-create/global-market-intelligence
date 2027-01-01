@@ -1,0 +1,47 @@
+{
+  "notice": "TEST ONLY: observed JSON structure with artificial dates and numbers; not an EIA report.",
+  "metadata": {
+    "source": "U.S. Energy Information Administration",
+    "release_name": "Weekly Petroleum Status Report",
+    "data_description": "Commercial Crude Oil Stocks (Excluding SPR)",
+    "periodicity": "Weekly",
+    "release_date": "2020-07-09",
+    "release_time": "10:30 am",
+    "time_period": {
+      "start_date": "2020-06-19",
+      "end_date": "2020-07-03",
+      "description": "TEST ONLY"
+    },
+    "suppression_flag_codes": {
+      "codes": {
+        "--": "Not Applicable",
+        "-": "Data Not Available"
+      }
+    }
+  },
+  "data": {
+    "U.S.": {
+      "sourcekey": "WCESTUS1",
+      "description": "U.S. Weekly Crude Oil Ending Stocks Excluding SPR (thousand barrels)",
+      "units": "thousand barrels",
+      "time_series": [
+        {
+          "date": "2020-06-19",
+          "value": 800.0,
+          "suppression_flag": null
+        },
+        {
+          "date": "2020-07-03",
+          "value": 1000.0,
+          "suppression_flag": null
+        },
+        {
+          "date": "2020-06-26",
+          "value": 900.0,
+          "suppression_flag": null
+        }
+      ]
+    },
+    "by_padd": {}
+  }
+}

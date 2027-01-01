@@ -1,0 +1,5 @@
+[
+  {"id":"official-1","input_table":"news","source_code":"FED","source_name":"TEST ONLY Federal Reserve","title":"Federal Reserve raises interest rates by 25 basis points","url":"https://www.federalreserve.gov/test-only-1","published_at":"2026-11-22T10:00:00+00:00","fetched_at":"2026-11-22T10:05:00+00:00","country_region":"US"},
+  {"id":"media-1","input_table":"discovery_articles","source_code":"GDELT","source_name":"GDELT 2.0 GKG","title":"Fed hikes rates 25 bps","url":"https://example.org/test-only-1","published_at":"2026-11-22T10:00:00+00:00","fetched_at":"2026-11-22T10:05:00+00:00"},
+  {"id":"media-2","input_table":"discovery_articles","source_code":"GDELT","source_name":"GDELT 2.0 GKG","title":"Federal Reserve increases interest rates by 25 basis points","url":"https://example.net/test-only-2","published_at":"2026-11-22T10:00:00+00:00","fetched_at":"2026-11-22T10:05:00+00:00"}
+]

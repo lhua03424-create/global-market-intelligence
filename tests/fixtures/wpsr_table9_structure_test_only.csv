@@ -1,0 +1,19 @@
+TEST ONLY synthetic dates and numbers - not an official EIA report
+STUB_1,STUB_2,01/10/20,01/03/20,01/11/19,01/12/18,01/10/20,01/11/19
+Crude Oil Production ,Domestic Production,"1,200","1,100","1,000",900,"1,150",950
+Crude Oil Production ,Alaska,100,90,80,70,95,75
+Refiner Inputs and Utilization ,Crude Oil Inputs,"1,500","1,400","1,300","1,200","1,450","1,250"
+Refiner Inputs and Utilization ,East Coast (PADD 1),100,100,100,100,100,100
+Refiner Inputs and Utilization ,Gross Inputs,"1,600","1,500","1,400","1,300","1,550","1,350"
+Refiner Inputs and Utilization ,Percent Utilization,90.0,88.0,86.0,84.0,89.0,85.0
+Refiner Inputs and Utilization ,East Coast (PADD 1),80.0,78.0,76.0,74.0,79.0,75.0
+Stocks (Million Barrels) ,Crude Oil (including SPR),150.000,140.000,130.000,120.000,--,--
+Stocks (Million Barrels) ,Commercial,100.000,90.000,80.000,70.000,--,--
+Stocks (Million Barrels) ,Cushing Oklahoma,1.000,1.000,1.000,1.000,--,--
+Stocks (Million Barrels) ,SPR,50.000,50.000,50.000,50.000,--,--
+Stocks (Million Barrels) ,Total Motor Gasoline,60.000,55.000,50.000,45.000,--,--
+Stocks (Million Barrels) ,Distillate Fuel Oil,30.000,31.000,32.000,33.000,--,--
+Imports ,Total Crude Oil Incl SPR,600,500,400,300,550,350
+Exports ,Crude Oil,300,300,300,300,300,300
+Net Imports (Incl SPR) ,Crude Oil,300,200,100,0,250,50
+Product Supplied ,Total Product Supplied,"2,000","1,900","1,800","1,700","1,950","1,750"
