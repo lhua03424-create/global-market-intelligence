@@ -1,0 +1,3 @@
+# Optional for demo.py. Install for the full offline suite and PDF extraction.
+pypdf==6.21.4
+tzdata; sys_platform == "win32"
